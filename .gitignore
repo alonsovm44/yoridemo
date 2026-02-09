@@ -1,0 +1,6 @@
+config.json
+*.exe
+*.o
+*.obj
+.yori_build.cache
+.log

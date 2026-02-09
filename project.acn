@@ -1,0 +1,48 @@
+COM{ 
+  YORI PROJECT: Math Utils Library
+  TARGET: C++
+  MODE: Make
+}
+
+INTENT: "Create a reusable math library and a program that uses it"
+
+COM= ESTRUCTURA DEL PROYECTO
+
+COM= 1. Header Definition
+COM= The interface of our library
+EXPORT: "include/math_utils.hpp"
+ $${
+   Define a namespace 'math_utils'
+   Declare two functions:
+   1. int factorial(int n)
+   2. bool is_prime(int n)
+}$$ 
+EXPORT: END
+COM= 2. Implementation
+COM= The source code for the library
+EXPORT: "src/math_utils.cpp"
+ $${
+   Implement the functions declared in math_utils.hpp
+   HINT: Use <cmath> if needed
+}$$ 
+EXPORT: END
+COM= 3. Main Application
+COM= A console app that tests the library
+EXPORT: "src/main.cpp"
+ $${
+   Include "math_utils.hpp"
+   In main():
+   1. Print the factorial of 5
+   2. Print if 17 is a prime number
+}$$
+EXPORT: END
+COM=4. Build Script
+COM=Compile the library and link it with main
+EXPORT: "Makefile"
+ $${
+    Targets: all, clean
+    Compile math_utils.cpp to math_utils.o
+    Compile main.cpp to main.o
+    Link them to 'math_app'
+}$$ 
+EXPORT: END
